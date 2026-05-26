@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    background-color: #7cacdd;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* MAIN FLEXBOX */
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+#content {
+    flex: 3;
+}
+
+aside {
+    flex: 1;
+    background-color: #ecf0f1;
+    padding: 15px;
+    border-radius: 8px;
+    height: fit-content;
+    position: sticky;
+    top: 200px;
+}
+
+/* ARTIKEL */
+article {
+    margin-bottom: 20px;
+}
+
+article img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* BIODATA */
+.biodata {
+    text-align: center;
+}
+
+.biodata img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid #7cacdd;
+}
+
+.bio-item {
+    margin-bottom: 10px;
+}
+
+.bio-item strong {
+    color: #34495e;
+}
+
+.bio-item p {
+    margin: 2px 0 0;
+    font-size: 14px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #7cacdd;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+}
